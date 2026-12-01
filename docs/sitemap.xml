@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://kursmedia.com/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://kursmedia.com/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://kursmedia.com/konflikty.html</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://kursmedia.com/ekonomika.html</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://kursmedia.com/politika.html</loc><lastmod>2026-11-26</lastmod></url>
-<url><loc>https://kursmedia.com/mir.html</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://kursmedia.com/mir.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://kursmedia.com/ukraina.html</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://kursmedia.com/kompanii/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://kursmedia.com/kompanii/bank-rossii.html</loc><lastmod>2026-11-12</lastmod></url>
@@ -139,4 +139,5 @@
 <url><loc>https://kursmedia.com/en/articles/carlyle-lukoil-foreign-assets.html</loc><lastmod>2026-11-16</lastmod><image:image><image:loc>https://kursmedia.com/img/carlyle-lukoil-zarubezhnye-aktivy.jpg</image:loc></image:image></url>
 <url><loc>https://kursmedia.com/en/articles/vk-v-eu-council.html</loc><lastmod>2026-11-16</lastmod><image:image><image:loc>https://kursmedia.com/img/vk-protiv-soveta-es.jpg</image:loc></image:image></url>
 <url><loc>https://kursmedia.com/en/about.html</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://kursmedia.com/materialy/narva-border-closure-estonia.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Narva_river_Fortresses%2C_Estonia_and_Russia.jpg/960px-Narva_river_Fortresses%2C_Estonia_and_Russia.jpg</image:loc></image:image></url>
 </urlset>
