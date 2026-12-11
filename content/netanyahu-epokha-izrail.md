@@ -4,6 +4,7 @@ date: 2026-12-11 09:00
 rubric: mir
 description: 10 декабря 2026 года Биньямин Нетаньяху покинул пост премьер-министра после почти 19 лет у власти. Экономические перемены, Авраамовы соглашения, судебная реформа, 7 октября и война: что осталось после его эпохи.
 image: netanyahu-portrait.jpg
+image_mode: natural
 image_url: https://upload.wikimedia.org/wikipedia/commons/7/74/Benjamin_Netanyahu%2C_February_2023.jpg
 image_caption: Официальный портрет Биньямина Нетаньяху, февраль 2023 года
 image_credit: Avi Ohayon / Government Press Office of Israel
