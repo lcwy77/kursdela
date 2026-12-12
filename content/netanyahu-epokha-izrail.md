@@ -1,8 +1,6 @@
 title: Биньямин Нетаньяху: почти 19 лет у власти
 seo_title: Биньямин Нетаньяху ушёл с поста премьера: итоги почти 19 лет у власти
 date: 2026-12-12 09:00
-editorial_status: draft
-editorial_note: Черновик на отдельной ветке; не публиковать без одобрения редактора.
 rubric: mir
 description: 10 декабря 2026 года Биньямин Нетаньяху покинул пост премьер-министра после трёх периодов во главе правительства. Экономика, Авраамовы соглашения, судебная реформа, 7 октября и уголовный процесс: итоги его политической эпохи.
 image: netanyahu-portrait.jpg
@@ -60,7 +58,6 @@ src: Reuters: судьи рекомендовали прокуратуре от�
 
 Одним из наиболее заметных дипломатических результатов Нетаньяху стали Авраамовы соглашения 2020 года. При посредничестве администрации Дональда Трампа Израиль установил дипломатические отношения с Объединёнными Арабскими Эмиратами и Бахрейном, а затем восстановил официальные связи с Марокко. Судан также объявил о нормализации отношений, однако процесс полноценного оформления соглашения был заморожен внутренним кризисом и войной в стране.
 
-!фото: abraham-accords.jpg | Подписание Авраамовых соглашений в Белом доме, 15 сентября 2020 года. На снимке Дональд Трамп, министр иностранных дел Бахрейна Абдуллатиф бин Рашид Аль-Заяни, премьер-министр Израиля Биньямин Нетаньяху и глава МИД ОАЭ Абдалла бин Заид | Tia Dufour / White House | Public Domain | https://commons.wikimedia.org/wiki/File:President_Trump_and_The_First_Lady_Participate_in_an_Abraham_Accords_Signing_Ceremony_(50345684418).jpg | https://upload.wikimedia.org/wikipedia/commons/f/f1/President_Trump_and_The_First_Lady_Participate_in_an_Abraham_Accords_Signing_Ceremony_%2850345684418%29.jpg
 
 !фото: abraham-accords.jpg | Биньямин Нетаньяху, Дональд Трамп и представители ОАЭ и Бахрейна на церемонии подписания Авраамовых соглашений в Белом доме, 15 сентября 2020 года | Белый дом, официальный снимок Тиа Дюфур | PD | https://commons.wikimedia.org/wiki/File:President_Trump_and_The_First_Lady_Participate_in_an_Abraham_Accords_Signing_Ceremony_(50345684418).jpg | https://upload.wikimedia.org/wikipedia/commons/f/f1/President_Trump_and_The_First_Lady_Participate_in_an_Abraham_Accords_Signing_Ceremony_%2850345684418%29.jpg
 
