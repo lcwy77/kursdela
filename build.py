@@ -817,12 +817,13 @@ def article_main(p, posts, path, lang="ru", ru_link="", cos=None):
     en = lang == "en"
     url = url_of(path)
     upd = f'<span>{"Updated" if en else "Обновлено"} <time datetime="{p["updated"].isoformat()}">{ru_date(p["updated"], lang)}, {p["updated"]:%H:%M}</time></span>' if p["updated"] != p["date"] else ""
-    by = "Kurs Media editorial team" if en else f"Редакция «{BRAND}»"
+    by = esc(p.get("author") or ("Kurs Media editorial team" if en else f"Редакция «{BRAND}»"))
+    bio = f'<p class="authorbio" style="margin:-.7rem 0 1.5rem;color:var(--ink-2);font:400 .9rem/1.5 var(--sans)">{esc(p["author_bio"])}</p>' if p.get("author_bio") else ""
     share = (f'<div class="share"><a href="https://t.me/share/url?url={quote(url, safe="")}&amp;text={quote(p["title"], safe="")}" rel="noopener" target="_blank">{"Telegram" if en else "Телеграм"}</a>'
              f'<a href="https://vk.com/share.php?url={quote(url, safe="")}" rel="noopener" target="_blank">{"VK" if en else "ВКонтакте"}</a>'
              f'<button type="button" data-copy="{"Link copied" if en else "Ссылка скопирована"}">{"Copy link" if en else "Скопировать ссылку"}</button></div>')
     head = f"""<header class="story-head"><div class="kick">{rub_link(p, '../', lang)}</div><h1>{esc(p['title'])}</h1><p class="dek">{esc(p['description'])}</p></header>
-<div class="byline"><div class="when"><span class="by">{by}</span><time datetime="{p['date'].isoformat()}">{ru_date(p['date'], lang)}, {p['date']:%H:%M}</time>{upd}</div>{share}</div>"""
+<div class="byline"><div class="when"><span class="by">{by}</span><time datetime="{p['date'].isoformat()}">{ru_date(p['date'], lang)}, {p['date']:%H:%M}</time>{upd}</div>{share}</div>{bio}"""
     hero = (f'<figure class="hero"><div class="ph{" natural" if p.get("image_mode") == "natural" else ""}">{img(p, "(min-width:78rem) 46rem, (min-width:62rem) 62vw, 100vw", eager=True)}</div>'
             f'<figcaption>{esc(p.get("image_caption", ""))}. <span class="cr">{credit(p, lang)}</span></figcaption></figure>') if p.get("image") else ""
     def inphoto(spec):
@@ -840,7 +841,10 @@ def article_main(p, posts, path, lang="ru", ru_link="", cos=None):
         paras.insert(min(2, len(paras)), g)
     src = "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a></li>' for t, u in p["sources"])
     note = '<p class="note" style="margin:0 0 .6rem">Most sources are in Russian.</p>' if en else ""
-    if en:
+    if p.get("author"):
+        sign = (f'<p class="sign"><strong>Авторская колонка: {esc(p["author"])}.</strong> '
+                f'Исправления и обратная связь: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>')
+    elif en:
         sign = f'<p class="sign"><strong>Kurs Media editorial team.</strong> Corrections and statements from the parties: <a href="mailto:{EMAIL}">{EMAIL}</a>.{ru_link}</p>'
     else:
         sign = (f'<p class="sign"><strong>Редакция «{SITE_NAME}»</strong>. Канал в телеграме: <a href="{CHANNEL}" rel="noopener">t.me/economskepticism</a>. '
@@ -906,9 +910,9 @@ def news_ld(p, path, lang="ru"):
     rub_name, rub_file, _ = R[p["rubric"]]
     og = og_of(p, lang)
     og_url = og if og.startswith(("http://", "https://")) else f"{SITE_URL}/{og}"
-    art = {"@type": "NewsArticle", "headline": p["title"], "description": p["description"],
+    art = {"@type": "OpinionNewsArticle" if p.get("author") else "NewsArticle", "headline": p["title"], "description": p["description"],
            "datePublished": p["date"].isoformat() + "+03:00", "dateModified": p["updated"].isoformat() + "+03:00", "inLanguage": lang,
-           "author": org_ld(lang), "publisher": org_ld(lang), "articleSection": rub_name,
+           "author": ({"@type": "Person", "name": p["author"]} if p.get("author") else org_ld(lang)), "publisher": org_ld(lang), "articleSection": rub_name,
            "mainEntityOfPage": url_of(path), "image": [p.get("image_url") or f"{SITE_URL}/img/{p.get('image', 'og.png')}", og_url]}
     crumbs = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": EN_NAME if lang == "en" else SITE_NAME, "item": home},
